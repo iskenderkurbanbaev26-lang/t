@@ -1,0 +1,28 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Анна Иванова",
+      "email": "anna@example.com",
+      "phone": "+7 123 456 7890",
+      "company": "TechCorp",
+      "avatar": "https://i.pravatar.cc/50?img=1"
+    },
+    {
+      "id": 2,
+      "name": "Иван Петров",
+      "email": "ivan.petrov@email.com",
+      "phone": "+7 987 654 3210",
+      "company": "WebSolutions",
+      "avatar": "https://i.pravatar.cc/50?img=3"
+    },
+    {
+      "id": 3,
+      "name": "Ольга Сидорова",
+      "email": "olga.sidorova@example.com",
+      "phone": "+7 555 123 4567",
+      "company": "SoftGroup",
+      "avatar": "https://i.pravatar.cc/50?img=5"
+    }
+  ]
+}

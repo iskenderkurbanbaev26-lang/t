@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <body>
+    <div class="container">
+        <h1>Менеджер Пользователей</h1>
+        <div class="toolbar">
+            <button class="btn-primary" onclick="loadData()">Загрузить данные</button>
+            <div class="search-box">
+                <input type="text" placeholder="Поиск пользователей..." id="searchInput" onkeyup="searchUsers()">
+                <span class="search-icon"></span>
+            </div>
+        </div>
+
+        <div class="user-list">
+            <h2 class="section-title">Список Пользователей</h2>
+            
+            <div class="user-item" data-name="анна иванова">
+                <img src="https://i.pravatar.cc/50?img=1  " alt="Анна Иванова" class="user-avatar">
+                <div class="user-info">
+                    <div class="user-name">Анна Иванова</div>
+                    <div class="user-detail">Email: <a href="mailto:anna@example.com">anna@example.com</a></div>
+                    <div class="user-detail">Phone: +7 123 456 7890</div>
+                    <div class="user-detail">Company: TechCorp</div>
+                </div>
+                <button class="btn-delete" onclick="deleteUser(this)">Удалить</button>
+            </div>
+
+            <div class="user-item" data-name="иван петров">
+                <img src="https://i.pravatar.cc/50?img=3  " alt="Иван Петров" class="user-avatar">
+                <div class="user-info">
+                    <div class="user-name">Иван Петров</div>
+                    <div class="user-detail">Email: <a href="mailto:ivan.petrov@email.com">ivan.petrov@email.com</a></div>
+                    <div class="user-detail">Phone: +7 987 654 3210</div>
+                    <div class="user-detail">Company: WebSolutions</div>
+                </div>
+                <button class="btn-delete" onclick="deleteUser(this)">Удалить</button>
+            </div>
+            <div class="user-item" data-name="ольга сидорова">
+                <img src="https://i.pravatar.cc/50?img=5  " alt="Ольга Сидорова" class="user-avatar">
+                <div class="user-info">
+                    <div class="user-name">Ольга Сидорова</div>
+                    <div class="user-detail">Email: <a href="mailto:olga.sidorova@example.com">olga.sidorova@example.com</a></div>                    <div class="user-detail">Phone: +7 555 123 4567</div>
+                    <div class="user-detail">Company: SoftGroup</div>
+                </div>
+          <button class="btn-delete" data-id="1" onclick="deleteUser(this)">Удалить</button>
+            </div>
+        </div>
+        <div class="add-user-section">
+            <h2 class="section-title">Добавить Пользователя</h2>
+            
+            <form id="addUserForm" onsubmit="addUser(event)">
+                <div class="form-group">
+                    <label for="name">Имя:</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Телефон:</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Пароль:</label>
+                    <input type="password" id="password" name="password" required>
+                </div>
+
+                <button type="submit" class="btn-add">Добавить</button>
+            </form>
+        </div>
+<div id="errorNotification" class="notification notification-error hidden">
+            <span class="notification-icon">!</span>
+            <span>Ошибка: Неверный формат email!</span>
+        </div>
+
+        <div id="successNotification" class="notification notification-success hidden">
+            <span class="notification-icon">✓</span>
+            <script src="./main.js"></script>
+</body>
+</html>
